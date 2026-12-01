@@ -1,0 +1,9 @@
+
+@Vessels_crud_HostAddress = http://localhost:5169
+
+GET {{Vessels_crud_HostAddress}}/weatherforecast/
+Accept: application/json
+
+GET {{Vessels_crud_HostAddress}}/api/vessels
+Accept: application/json
+###
